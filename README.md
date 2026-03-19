@@ -156,8 +156,8 @@ I'm always open to connecting, learning from others and finding people who are b
 ✦ &nbsp; *"Every expert was once a beginner. Every pro was once an amateur."* &nbsp; ✦
 ✦ &nbsp; *"YOU GOT THIS!!"* &nbsp; ✦
 
-<br/>
+<!-- <br/>
 
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=lebolee14.lebolee14&color=7B006B)
 
-</div>
+</div> -->
